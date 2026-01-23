@@ -16,6 +16,8 @@ export default function Home() {
         <Link className="underline" to="/messenger">Messenger</Link>
         <Link className="underline" to="/ecommerce">E-Commerce</Link>
         <Link className="underline" to="/maplistsplit">Map + List Split</Link>
+        <Link className="underline" to="/settings">Settings</Link>
+        
         </div>
     )
 }

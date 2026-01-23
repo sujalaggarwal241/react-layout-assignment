@@ -15,6 +15,7 @@ import CrmRecordDetail from "./pages/CrmRecordDetail"
 import Messenger from "./pages/Messenger"
 import ECommerce from "./pages/ECommerce"
 import MapListSplit from "./pages/MapListSplit"
+import Settings from "./pages/Settings"
 
 
 
@@ -38,6 +39,7 @@ function App() {
       <Route path='/messenger' element={<Messenger/>} />
       <Route path='/ecommerce' element={<ECommerce/>} />
       <Route path="/maplistsplit" element={<MapListSplit/>} />
+      <Route path="/settings" element={<Settings/>} />
       </Routes>
     </BrowserRouter>
   )
