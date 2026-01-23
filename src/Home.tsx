@@ -15,6 +15,7 @@ export default function Home() {
         <Link className="underline" to="/crmrecord">CRM record</Link>
         <Link className="underline" to="/messenger">Messenger</Link>
         <Link className="underline" to="/ecommerce">E-Commerce</Link>
+        <Link className="underline" to="/maplistsplit">Map + List Split</Link>
         </div>
     )
 }

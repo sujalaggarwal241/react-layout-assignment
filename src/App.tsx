@@ -14,6 +14,7 @@ import FilterGrid from "./pages/FilterGrid"
 import CrmRecordDetail from "./pages/CrmRecordDetail"
 import Messenger from "./pages/Messenger"
 import ECommerce from "./pages/ECommerce"
+import MapListSplit from "./pages/MapListSplit"
 
 
 
@@ -36,6 +37,7 @@ function App() {
       <Route path="/crmrecord" element={<CrmRecordDetail/>} />
       <Route path='/messenger' element={<Messenger/>} />
       <Route path='/ecommerce' element={<ECommerce/>} />
+      <Route path="/maplistsplit" element={<MapListSplit/>} />
       </Routes>
     </BrowserRouter>
   )
