@@ -9,7 +9,7 @@ const Main = (props : PropsWithChildren) => {
   return <div className="flex-1 flex overflow-auto">{props.children}</div>
 }
 const LeftBox = (props? : { selected? : boolean }) => {
-  return <div className={`h-20 bg-neutral-200 rounded ${props?.selected}`} ></div>
+  return <div className={`h-20 bg-neutral-200 rounded ${props?.selected ? " border-2 !border-neutral-900" : "" }`} ></div>
 } 
 const RightBox = (props?: {selected? : boolean, extraClass?: string}) => {
   return <div className={`h-10 w-10 rounded bg-neutral-100 ${props?.selected ? " border-2 !border-neutral-900" : "" } ${props?.extraClass}`}></div>

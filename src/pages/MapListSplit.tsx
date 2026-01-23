@@ -1,7 +1,15 @@
+import Container from "../components/Container"
+import Navbar from "../components/Navbar"
 
 const MapListSplit = () => {
   return (
-    <div>MapListSplit</div>
+    <Container>
+      <Navbar>
+        <div className="h-8 w-32 bg-neutral-900 rounded">
+          
+        </div>
+      </Navbar>
+    </Container>
   )
 }
 
